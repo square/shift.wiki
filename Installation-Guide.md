@@ -8,7 +8,8 @@ This guide is designed to get you up and running on your local development machi
 
 ### Applying the pt-online-schema-change patch
 ```
-curl -k https://raw.githubusercontent.com/square/shift/master/ptosc-patch/0001-ptosc-square-changes.patch | patch `which pt-online-schema-change`
+git clone https://github.com/square/shift.git
+patch `which pt-online-schema-change` shift/ptosc-patch/0001-ptosc-square-changes.patch
 ```
 
 ### Startup the rails server

@@ -12,23 +12,23 @@ curl -k https://raw.githubusercontent.com/square/shift/master/ptosc-patch/0001-p
 ```
 
 ### Startup the rails server
+1. clone the repo and install gems
 ```
-# clone the repo and install gems
 git clone https://github.com/square/shift.git
 cd shift/ui
 gem install bundler
 bundle install
-
-# Edit config/database.yml as necessary
-
-# create the database and seed it with some data
-bundle exec rake db:setup
-
-# start the rails server
-bundle exec rails server
-
-# navigate to 127.0.0.1:3000 in your browser
 ```
+2. Edit config/database.yml to include your database's connection details
+3. Create the database and seed it with some data
+```
+bundle exec rake db:setup
+```
+4. Start the rails server
+```
+bundle exec rails server
+```
+# navigate to 127.0.0.1:3000 in your browser
 
 ### Startup the go runner
 ```

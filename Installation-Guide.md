@@ -28,7 +28,7 @@ bundle exec rake db:setup
 ```
 bundle exec rails server
 ```
-# navigate to 127.0.0.1:3000 in your browser
+5. navigate to 127.0.0.1:3000 in your browser
 
 ### Startup the go runner
 ```

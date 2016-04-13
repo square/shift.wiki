@@ -6,7 +6,7 @@ This guide is designed to get you up and running on your local development machi
 * **MySQL**: Use version 5.4 or later. Installation guides found [here](https://dev.mysql.com/downloads/installer/)
 * **Percona Toolkit**: Use version 2.2.15. Installation guides found [here](https://www.percona.com/downloads/percona-toolkit/2.2.15/)
 
-### Applying the pt-online-schema-change patch
+### Apply the pt-online-schema-change patch
 ```
 git clone https://github.com/square/shift.git
 patch your/path/to/pt-online-schema-change shift/ptosc-patch/0001-ptosc-square-changes.patch
